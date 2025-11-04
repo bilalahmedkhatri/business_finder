@@ -1,0 +1,7 @@
+{
+  "name": "GeoAI Business Finder",
+  "description": "An AI-powered search engine to find businesses on Google Maps, specifically targeting those without websites. Users can specify a location, a search query, and customize the AI's system prompt to refine results.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
